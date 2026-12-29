@@ -34,7 +34,7 @@ Oracle Client 는 필요 없습니다. Oracle 접속에는 Java 8 이상과 ojdb
 ## 가격
 
 - **개인 용도**: 무료. [무료 키](https://sql.horeetec.com/free.html)를 1년마다 다시 받습니다.
-- **회사 업무용**: 1명 99,000원(부가세 포함) · 해외 $99, 1년 업데이트 포함. 2027년 1월 20일 베타가 끝나기 전까지는 회사에서도 무료입니다. [가격 보기](https://sql.horeetec.com/#pricing)
+- **회사 업무용**: 1명 99,000원(부가세 포함) · 해외 $99, 1년 업데이트 포함. 베타가 끝나는 정식판 1.0.0 공개 전까지는 회사에서도 무료입니다. [가격 보기](https://sql.horeetec.com/#pricing)
 
 ## 문의 · 오류 신고
 
@@ -67,7 +67,7 @@ Windows 10 · 11 (64-bit). Settings are kept in `%APPDATA%\ho-sql` across update
 
 ### Pricing
 
-Free for personal use, with a [free key](https://sql.horeetec.com/en/free.html) renewed yearly. Business use is $99 per user with one year of updates, and is free until the beta ends on January 20, 2027.
+Free for personal use, with a [free key](https://sql.horeetec.com/en/free.html) renewed yearly. Business use is $99 per user with one year of updates, and is free until the beta ends with the release of version 1.0.0.
 
 ### Feedback
 
